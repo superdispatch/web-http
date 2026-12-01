@@ -1,0 +1,7 @@
+{
+  "extends": [
+    "github>superdispatch/renovate-config",
+    "github>superdispatch/renovate-config//opt-in/npm-lib",
+    "schedule:monthly"
+  ]
+}
