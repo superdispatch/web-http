@@ -16,4 +16,4 @@ jobs:
       - run: pnpm tsc
       - run: pnpm lint
       - run: pnpm test
-      - uses: codecov/codecov-action@v2
+      - uses: codecov/codecov-action@f32b3a3741e1053eb607407145bc9619351dc93b # v2
