@@ -13,8 +13,8 @@ jobs:
       - run: pnpm tsc
       - run: pnpm lint
       - run: pnpm test
-      - uses: codecov/codecov-action@v2
-      - uses: EndBug/add-and-commit@v7
+      - uses: codecov/codecov-action@f32b3a3741e1053eb607407145bc9619351dc93b # v2
+      - uses: EndBug/add-and-commit@8c12ff729a98cfbcd3fe38b49f55eceb98a5ec02 # v7
         if: ${{ failure() && github.actor == 'renovate' }}
 
   build:
